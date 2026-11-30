@@ -1,0 +1,13 @@
+# youtube-resources
+
+Fichiers cités dans les vidéos YouTube de Kevin Tomas : chaîne française [@kevin_tomas](https://www.youtube.com/@kevin_tomas) et chaîne anglaise [@kevintomasai](https://www.youtube.com/@kevintomasai). Un dossier par vidéo, lié depuis sa description.
+
+Files cited in Kevin Tomas's YouTube videos. One folder per video, linked from its description.
+
+| Dossier | Vidéo |
+|---|---|
+| [fr/ia-remplit-fiche-power-apps](fr/ia-remplit-fiche-power-apps) | Power Apps : l'IA remplit ta fiche à partir d'un mail et d'une image |
+
+Les documents de démonstration sont fictifs. Licence CC0 : réutilisation libre.
+
+Formations Power Platform : https://www.custom-digital-services.com/
