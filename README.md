@@ -6,7 +6,7 @@ Files cited in Kevin Tomas's YouTube videos. One folder per video, linked from i
 
 | Dossier | Vidéo |
 |---|---|
-| [fr/ia-remplit-fiche-power-apps](fr/ia-remplit-fiche-power-apps) | Power Apps : l'IA remplit ta fiche à partir d'un mail et d'une image |
+| [fr/ia-remplit-fiche-power-apps](fr/ia-remplit-fiche-power-apps) | [Power Apps : l'IA remplit ta fiche à partir d'un mail et d'une image](https://youtu.be/dSEKdPUJHCo) |
 
 Les documents de démonstration sont fictifs. Licence CC0 : réutilisation libre.
 
