@@ -1,5 +1,7 @@
 # Power Apps : l'IA remplit ta fiche à partir d'un mail et d'une image
 
+Vidéo : https://youtu.be/dSEKdPUJHCo (en ligne le 3 décembre 2026 à 12:00, heure de Paris)
+
 Fichiers de la démonstration, pour refaire l'essai dans ta propre application pilotée par modèle.
 
 | Fichier | Usage dans la vidéo |
