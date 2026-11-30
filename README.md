@@ -7,6 +7,7 @@ Files cited in Kevin Tomas's YouTube videos. One folder per video, linked from i
 | Dossier | Vidéo |
 |---|---|
 | [fr/ia-remplit-fiche-power-apps](fr/ia-remplit-fiche-power-apps) | [Power Apps : l'IA remplit ta fiche à partir d'un mail et d'une image](https://youtu.be/dSEKdPUJHCo) |
+| [en/sales-agent-ep1](en/sales-agent-ep1) | [Copilot Studio: Build a Sales Agent, Then Check Its Score](https://youtu.be/4oE9hStQWmw) |
 
 Les documents de démonstration sont fictifs. Licence CC0 : réutilisation libre.
 
