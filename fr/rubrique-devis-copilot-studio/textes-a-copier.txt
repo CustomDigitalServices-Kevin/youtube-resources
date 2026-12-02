@@ -1,0 +1,56 @@
+Rubrique Copilot Studio qui calcule un devis : tous les textes saisis dans la vidéo, dans l'ordre.
+
+ÉTAPE 1 : NOM DE L'AGENT (assistant standard)
+Devis Imprimerie Lumen
+
+ÉTAPE 2 : NOM DE LA RUBRIQUE
+Estimer un devis
+
+ÉTAPE 2 : DESCRIPTION DE LA RUBRIQUE (champ « Décrivez brièvement ce que fait la rubrique »)
+Estime le prix d'une commande d'impression : demande le produit et la quantité, calcule le prix et applique la remise à partir de 1000 exemplaires.
+
+ÉTAPE 3 : 1re QUESTION (Identifier = Options à choix multiples)
+Quel produit veux-tu imprimer ?
+
+Options pour l'utilisateur :
+Flyers A5
+Cartes de visite
+Affiches A3
+
+Nom de la variable :
+Produit
+
+ÉTAPE 4 : 2e QUESTION (Identifier = Nombre)
+Combien d'exemplaires ?
+
+Nom de la variable :
+Quantite
+
+ÉTAPE 5 : VARIABLE Prix, FORMULE DU PRIX (Valeur de fin > ... > onglet Formule)
+Switch(Text(Topic.Produit), "Flyers A5", 0.15, "Cartes de visite", 0.08, "Affiches A3", 1.5) * Topic.Quantite
+
+ÉTAPE 6 : CONDITION
+Quantite   est supérieur ou égal à   1000
+
+ÉTAPE 6 : FORMULE DE LA REMISE (variable Prix, onglet Formule)
+Topic.Prix * 0.9
+
+ÉTAPE 7 : MESSAGE SOUS LA CONDITION
+Remise de 10 % appliquée à partir de 1000 exemplaires.
+
+ÉTAPE 7 : MESSAGE SOUS « Toutes les autres conditions »
+Prix plein : la remise commence à 1000 exemplaires.
+
+ÉTAPE 7 : DERNIER MESSAGE (après la fusion des 2 branches)
+Devis pour {Produit}, {Quantite} exemplaires : {Prix} € HT.
+Tape le texte, et insère chaque variable avec l'icône {x} « Insérer une variable » : ne tape pas les accolades.
+
+ÉTAPE 8 : PHRASE DE TEST
+J'aimerais connaître le prix d'une impression.
+
+ÉTAPE 9 : PHRASES DE TEST DE LA DESCRIPTION
+Tu peux me donner un tarif pour imprimer quelque chose ?
+À quelle heure ouvrez-vous le samedi ?
+
+ÉTAPE 9 : MAUVAISE DESCRIPTION, POUR L'ESSAI SEULEMENT (remets la bonne ensuite)
+Répond aux questions sur les horaires d'ouverture.
