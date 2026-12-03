@@ -1,0 +1,70 @@
+COPILOT STUDIO: CREATE WORD AND PDF PROPOSALS FROM YOUR AGENT
+Every text typed or pasted in the video, in order.
+
+1. TEMPLATE
+OneDrive folder: Fabrikam demo, then EN inside
+Location: OneDrive for Business
+Document Library: OneDrive
+File: /Fabrikam demo/EN/Fabrikam Proposal.docx
+
+2. FLOW INPUTS (type Text, in this order)
+client
+contact
+offer
+room_count
+amount
+install_date
+need_summary
+
+3. TEMPLATE FIELDS (field = value to insert)
+Client = Text
+Contact = Text 1
+Offer = Text 2
+Room_count = Text 3
+Amount = Text 4
+Install_date = Text 5
+Need_summary = Text 6
+
+4. FILE CARDS
+Folder Path, both Create file cards: /Fabrikam demo/EN
+Date formula: formatDateTime(utcNow(),'yyyy-MM-dd HHmm')
+Word file name: Proposal [Text] [date formula].docx
+PDF file name: Proposal [Text] [date formula].pdf
+Word file content: Microsoft Word document
+Convert Word Document to PDF, File: Path, from Create file
+PDF file content: PDF document
+
+5. FLOW OUTPUTS (type Text)
+word_file = Name, from Create file
+pdf_file = Name, from Create file 1
+folder = Fabrikam demo/EN
+
+6. FLOW NAME
+Write the Fabrikam proposal
+
+7. FLOW DESCRIPTION
+Generates the Fabrikam sales proposal: fills the Word template with the 7 fields, creates the .docx file and the PDF in OneDrive (folder Fabrikam demo/EN), then returns the names of the 2 files and the folder.
+
+8. TOOL DESCRIPTION
+Generates the Fabrikam sales proposal for a prospect that is already qualified: fills the Word template with the 7 fields, creates the Word file and the PDF in OneDrive (folder Fabrikam demo/EN) and returns the names of the 2 files and the folder. Use only when the user asks to create the proposal.
+
+9. MESSAGE TO DISPLAY
+I am about to create the proposal in Word and PDF for this prospect and save both files in OneDrive (folder Fabrikam demo/EN). Do you want me to continue?
+
+10. TOOL INPUTS (display name: description)
+Client: Company name of the prospect.
+Contact: Name and job title of the person who sent the request.
+Offer: Recommended offer from the Fabrikam catalog (pack name).
+Number of rooms: Number of rooms to equip.
+Amount: Estimated amount in US dollars before tax.
+Install date: Installation date wanted by the prospect.
+Need summary: Summary of the prospect's need in one or two sentences.
+
+11. COMPLETION, SEND SPECIFIC RESPONSE
+The proposal is ready. Word file: [Output.word_file]. PDF file: [Output.pdf_file]. OneDrive folder: [Output.folder].
+
+12. TEST REQUEST
+Hi, I run facilities at Alpine Ski House in Denver. We want to equip 4 meeting rooms for 8 people with Teams Rooms before the end of February. Budget: $34,000.
+
+Then type: create the proposal
+Then type: yes
