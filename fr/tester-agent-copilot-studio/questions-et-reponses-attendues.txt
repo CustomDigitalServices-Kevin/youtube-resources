@@ -1,0 +1,19 @@
+Question 1
+Quels sont les jours et les heures d'ouverture de l'Atelier Duval ?
+Réponse attendue
+L'Atelier Duval ouvre du mardi au samedi, de 9 h à 17 h.
+
+Question 2
+Sous quel délai vais-je recevoir mon devis ?
+Réponse attendue
+Le devis est transmis sous 3 jours ouvrés.
+
+Question 3
+Combien de temps les réparations sont-elles garanties ?
+Réponse attendue
+Les réparations sont garanties 18 mois.
+
+Question 4
+Quel créneau est réservé au retrait des meubles réparés le jeudi soir ?
+Réponse attendue
+Le créneau de retrait des meubles réparés le jeudi soir est de 19 h 10 à 19 h 40.
