@@ -1,0 +1,55 @@
+Formules pour Studio en français, séparateurs ; et ;;
+
+1re formule : Button1.OnSelect (« Lire la facture »)
+Set(varFacture; 'Traitement de la facture'.Predict(UploadedImage1.Image))
+
+2e formule : Label1.Text
+If(
+    IsBlank(varFacture);
+    "Charge une facture, puis clique sur Lire la facture.";
+    "Fournisseur : " & varFacture.Fields.VendorName.Value.Text & Char(10) &
+    "Facture : " & varFacture.Fields.InvoiceId.Value.Text & Char(10) &
+    "Date : " & varFacture.Fields.InvoiceDate.Value.Text & Char(10) &
+    "Échéance : " & varFacture.Fields.DueDate.Value.Text & Char(10) &
+    "Total HT : " & varFacture.Fields.SubTotal.Value.Text & Char(10) &
+    "TVA : " & varFacture.Fields.TotalTax.Value.Text & Char(10) &
+    "Total TTC : " & varFacture.Fields.InvoiceTotal.Value.Text & Char(10) & Char(10) &
+    Concat(
+        varFacture.Tables.Items.Rows;
+        Quantity.Value.Text & " x " & Description.Value.Text & " : " & Amount.Value.Text;
+        Char(10)
+    )
+)
+
+3e formule : Button2.OnSelect (« Enregistrer la facture », en-tête et lignes, étape 7)
+Set(
+    varEnTete;
+    Patch(
+        'Factures fournisseurs';
+        Defaults('Factures fournisseurs');
+        {
+            'Numéro de facture': varFacture.Fields.InvoiceId.Value.Text;
+            Fournisseur: varFacture.Fields.VendorName.Value.Text;
+            'Date de facture': DateValue(varFacture.Fields.InvoiceDate.Value.Text; "fr-FR");
+            'Date d''échéance': DateValue(varFacture.Fields.DueDate.Value.Text; "fr-FR");
+            'Total HT': Value(Trim(Substitute(varFacture.Fields.SubTotal.Value.Text; "€"; "")); "fr-FR");
+            TVA: Value(Trim(Substitute(varFacture.Fields.TotalTax.Value.Text; "€"; "")); "fr-FR");
+            'Total TTC': Value(Trim(Substitute(varFacture.Fields.InvoiceTotal.Value.Text; "€"; "")); "fr-FR")
+        }
+    )
+);;
+ForAll(
+    varFacture.Tables.Items.Rows As ligne;
+    Patch(
+        'Lignes de facture';
+        Defaults('Lignes de facture');
+        {
+            Description: ligne.Description.Value.Text;
+            Quantité: Value(ligne.Quantity.Value.Text; "fr-FR");
+            'Prix unitaire': Value(Trim(Substitute(ligne.UnitPrice.Value.Text; "€"; "")); "fr-FR");
+            Montant: Value(Trim(Substitute(ligne.Amount.Value.Text; "€"; "")); "fr-FR");
+            Facture: varEnTete
+        }
+    )
+);;
+Notify("Facture " & varEnTete.'Numéro de facture' & " enregistrée avec " & CountRows(varFacture.Tables.Items.Rows) & " lignes."; NotificationType.Success)
