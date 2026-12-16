@@ -10,6 +10,7 @@ Files cited in Kevin Tomas's YouTube videos. One folder per video, linked from i
 | [fr/rubrique-devis-copilot-studio](fr/rubrique-devis-copilot-studio) | [Copilot Studio : créer une rubrique qui calcule un devis](https://youtu.be/QCdjnX7Hxss) |
 | [fr/factures-ia-power-apps](fr/factures-ia-power-apps) | [Power Apps : l'IA lit tes factures et les enregistre dans Dataverse](https://youtu.be/HNo6w6jK7gM) |
 | [fr/tester-agent-copilot-studio](fr/tester-agent-copilot-studio) | [Copilot Studio : évalue ton assistant avec un jeu de tests](https://youtu.be/apWHGJyH04s) |
+| [fr/tableau-de-bord-copilot-pages](fr/tableau-de-bord-copilot-pages) | [Copilot Pages : crée un tableau de bord depuis Excel](https://youtu.be/x-PdYRTbzsM) |
 | [en/sales-agent-ep1](en/sales-agent-ep1) | [Copilot Studio: Build a Sales Agent, Then Check Its Score](https://youtu.be/4oE9hStQWmw) |
 | [en/sales-agent-ep2](en/sales-agent-ep2) | [Copilot Studio: Create Word and PDF Proposals From Your Agent](https://youtu.be/ivjSAHlOdz8) |
 
