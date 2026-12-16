@@ -1,0 +1,1 @@
+Dans cette même page, ajoute un filtre fonctionnel « Priorité » avec Toutes, Normale et Haute. Combine-le avec le filtre Statut pour recalculer les compteurs et les graphiques et filtrer le tableau. Garde le titre, la présentation et les 20 tickets du classeur joint.
