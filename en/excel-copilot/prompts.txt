@@ -1,0 +1,8 @@
+Prompt 1, clean the list:
+Clean this sales list, but show me the changes first. I want MM/DD/YYYY dates, full state names, sales in US dollars, and no duplicate orders.
+
+Prompt 2, build the report:
+Build a sales report on a new sheet, in US dollars: sales by state and by month, one chart, and 3 short takeaways.
+
+Prompt 3 (last prompt), add December:
+Add December to the sales report: the table, the chart and the takeaways.
