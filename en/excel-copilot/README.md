@@ -1,6 +1,6 @@
 # Copilot in Excel: Clean a Sales List and Build a Report
 
-Video on the Kevin Tomas | Field-Tested AI channel (https://www.youtube.com/@kevintomasai), out on December 24, 2026, 12:00 New York time.
+Video: https://youtu.be/P2T2fiBt8fg (out on December 24, 2026, 12:00 New York time)
 
 The sales file and the three prompts I use in the video, to clean the list and build the report in your own Excel on the web.
 
