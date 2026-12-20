@@ -1,6 +1,6 @@
 # Compare 3 Supplier Quotes With Copilot and Excel
 
-Video: out on December 29, 2026, 12:00 New York time.
+Video: https://youtu.be/p2Ezu7atXe4 (out on December 29, 2026, 12:00 New York time)
 
 The three supplier quotes and the prompt I use in the video. Attach the 3 PDFs in Copilot Chat, paste the prompt, and Copilot builds an Excel file with one row per item and per supplier, plus a second tab that adds up each quote.
 
