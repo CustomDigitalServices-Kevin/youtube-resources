@@ -15,6 +15,7 @@ Files cited in Kevin Tomas's YouTube videos. One folder per video, linked from i
 | [en/sales-agent-ep2](en/sales-agent-ep2) | [Copilot Studio: Create Word and PDF Proposals From Your Agent](https://youtu.be/ivjSAHlOdz8) |
 | [en/excel-copilot](en/excel-copilot) | [Copilot in Excel: Clean a Sales List and Build a Report](https://youtu.be/P2T2fiBt8fg) |
 | [en/excel-compare-quotes](en/excel-compare-quotes) | [Compare 3 Supplier Quotes With Copilot and Excel](https://youtu.be/p2Ezu7atXe4) |
+| [en/outlook-short-emails](en/outlook-short-emails) | [Get Short, Clear Emails From Copilot in Outlook](https://youtu.be/O1XRd4KJk9U) |
 
 Les documents de démonstration sont fictifs. Licence CC0 : réutilisation libre.
 
